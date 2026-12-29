@@ -18,7 +18,7 @@
 <symbol id="medal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.200"><circle cx="12" cy="9" r="7"/><circle cx="12" cy="9" r="3"/><path d="M8 15l-1 7 5-3 5 3-1-7"/></g></symbol>
 <symbol id="cal" viewBox="0 0 24 24"><path fill="currentColor" d="M6 2h2v3h8V2h2v3h3v17H3V5h3zm-1 8v10h14V10z"/></symbol>
 </svg>
-  <!-- Fundo fixo: fica parado enquanto o conteúdo rola -->
+
   <video class="bg" autoplay muted loop playsinline poster="assets/fundo.jpg">
     <source src="assets/fundo.mp4" type="video/mp4">
   </video>
@@ -32,13 +32,13 @@
   <section id="home">
     <div>
       <p class="social">
-        <a href="https://linkedin.com/in/kamivilela" aria-label="LinkedIn"><svg class="ic "><use href="#in"/></svg></a>
-        <a href="https://github.com/vilelakami" aria-label="GitHub"><svg class="ic "><use href="#gh"/></svg></a>
-        <a href="https://instagram.com/kamichandesune" aria-label="Instagram"><svg class="ic "><use href="#ig"/></svg></a>
+        <a href="https://linkedin.com/in/kamivilela" target="_blank" aria-label="LinkedIn"><svg class="ic "><use href="#in"/></svg></a>
+        <a href="https://github.com/vilelakami" target="_blank" aria-label="GitHub"><svg class="ic "><use href="#gh"/></svg></a>
+        <a href="https://instagram.com/kamichandesune" target="_blank" aria-label="Instagram"><svg class="ic "><use href="#ig"/></svg></a>
       </p>
       <h1>Hi, I’m Kami</h1>
       <h2>Fullstack Developer</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur metus ligula, aliquam non elit at, egestas facilisis turpis.</p>
+      <p>I build web applications from front to back, turning ideas into clean, responsive and useful products. I work with React, Next.js, TypeScript, Laravel and SQL.</p>
       <a class="btn" href="assets/cv.pdf" download><svg class="ic "><use href="#down"/></svg>Download CV</a>
       <a class="btn" href="mailto:vilelakamy18@gmail.com"><svg class="ic "><use href="#mail"/></svg>Hire Me</a>
     </div>
@@ -55,7 +55,11 @@
     <div>
       <h3>About me</h3>
       <h2 class="title">Get to <em>know</em> me!</h2>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur metus ligula, aliquam non elit at, egestas facilisis turpis. Quisque euismod molestie neque.</p>
+      <p>My name is Kami Victoria, and I am a technology student with experience
+      in creating visual solutions for the web, data management, and interactivity.
+      I am passionate about technology and love developing my skills through
+      personal projects. I am always committed to excellence and constantly
+      seeking new learning opportunities.</p>
       <a class="btn" href="#contacts">Let’s talk →</a>
     </div>
   </section>
@@ -63,9 +67,9 @@
   <section id="certificates">
     <div>
       <h2 class="title">CERTIFICATIONS <span>&amp; Badges</span></h2>
-      <article class="cert"><svg class="ic medal"><use href="#medal"/></svg><div><b>Lorem ipsum</b><small>lorem ipsum</small></div><time><svg class="ic "><use href="#cal"/></svg>Dez - 2026</time></article>
-      <article class="cert"><svg class="ic medal"><use href="#medal"/></svg><div><b>Lorem ipsum</b><small>lorem ipsum</small></div><time><svg class="ic "><use href="#cal"/></svg>Dez - 2026</time></article>
-      <article class="cert"><svg class="ic medal"><use href="#medal"/></svg><div><b>Lorem ipsum</b><small>lorem ipsum</small></div><time><svg class="ic "><use href="#cal"/></svg>Dez - 2026</time></article>
+      <article class="cert"><svg class="ic medal"><use href="#medal"/></svg><div><b>Ciência da Computação</b><small>Centro Universitário Senac</small></div><time><svg class="ic "><use href="#cal"/></svg>Fev-2024/Ago-2025</time></article>
+      <article class="cert"><svg class="ic medal"><use href="#medal"/></svg><div><b>Tecnologia em Sistemas para Internet</b><small>Centro Universitário Senac</small></div><time><svg class="ic "><use href="#cal"/></svg>Ago-2025 - present</time></article>
+      <article class="cert"><svg class="ic medal"><use href="#medal"/></svg><div><b>E.m. Integrado à T.I.</b><small>Senac Nações Unidas</small></div><time><svg class="ic "><use href="#cal"/></svg>Jan-2021/Dez-2023</time></article>
     </div>
     <div class="avatar"><img data-speed="0.08" src="assets/formatura.webp" alt="Avatar da Kami formanda"></div>
   </section>
@@ -76,14 +80,14 @@
       <div><button class="arrow" data-dir="-1" aria-label="Anterior">‹</button> <button class="arrow" data-dir="1" aria-label="Próximo">›</button></div>
     </header>
     <div class="track">
-      <div class="item" data-title="AgendaNext" data-type="Corporate" data-text="Descreva o projeto aqui." data-code="https://github.com/SEU-USUARIO" data-images="">
-        <span>Corporate</span><button class="card" aria-label="AgendaNext"></button>
+      <div class="item" data-title="AgendaNext" data-type="Corporate" data-text="Sistema de administração escolar para agendar visitas, gerenciar responsáveis e contatos e acompanhar o status de cada atendimento, com calendário e relatórios exportáveis. Feito com Next.js, React, TypeScript, Prisma, PostgreSQL e Tailwind CSS." data-images="assets/agendanext/ag1.png,assets/agendanext/ag2.png,assets/agendanext/ag3.png">
+        <span>Corporate</span><button class="card" aria-label="AgendaNext"><img src="assets/agendanext/agendanext.png" alt="AgendaNext"></button>
       </div>
-      <div class="item" data-title="Barbearia" data-type="Personal" data-text="Agendamento online para barbearia (em desenvolvimento)." data-code="https://github.com/SEU-USUARIO" data-images="">
-        <span>Personal</span><button class="card" aria-label="Barbearia"></button><a class="btn code" href="https://github.com/SEU-USUARIO">view code</a>
+      <div class="item" data-title="ResearchPoint" data-type="Corporate" data-text="Plataforma de gestão de pesquisas para criar, publicar e analisar questionários, com dashboard analítico em tempo real, perfis de acesso e exportação em CSV. Feita com React, Vite, Tailwind CSS e Recharts, com autenticação JWT e Docker." data-images="assets/researchpoint/rp1.jpeg,assets/researchpoint/rp2.jpeg,assets/researchpoint/rp3.jpeg">
+        <span>Corporate</span><button class="card" aria-label="ResearchPoint"><img src="assets/researchpoint/researchpoint.png" alt="ResearchPoint"></button>
       </div>
-      <div class="item" data-title="Projeto 3" data-type="Personal" data-text="Descreva o projeto aqui." data-code="https://github.com/SEU-USUARIO" data-images="">
-        <span>Personal</span><button class="card" aria-label="Projeto 3"></button><a class="btn code" href="https://github.com/SEU-USUARIO">view code</a>
+      <div class="item" data-title="Dimensiona" data-type="Personal" data-text="E-commerce com catálogo de produtos, carrinho, endereços, pedidos, pagamento via Mercado Pago e painel administrativo. Projeto Integrador do 3º semestre, feito com Laravel, PHP, Blade, Tailwind CSS, Vite e MySQL." data-code="https://github.com/projeto-integrador-3-ecommerce/ecommerce-project.git" data-images="assets/dimensiona/d1.png,assets/dimensiona/d2.png,assets/dimensiona/d3.png,assets/dimensiona/d4.png,assets/dimensiona/d5.png,assets/dimensiona/d6.png">
+        <span>Personal</span><button class="card" aria-label="Dimensiona"><img src="assets/dimensiona/dimensiona.png" alt="Dimensiona"></button><a class="btn code" href="https://github.com/projeto-integrador-3-ecommerce/ecommerce-project.git" target="_blank">view code</a>
       </div>
     </div>
   </section>
