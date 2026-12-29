@@ -2,7 +2,7 @@
 
 Portfolio pessoal de **Kami Victoria**, desenvolvedora fullstack. O projeto apresenta minha trajetória, formação, certificações, projetos e formas de contato em uma interface responsiva, moderna e com elementos interativos.
 
-**Acesse:** [vilelakami.github.io/kami-portfolio](https://vilelakami.github.io/kami-portfolio/)
+**Acesse:** [kami-portfolio](https://www.kami-portfolio-eight.vercel.app/)
 
 ![Prévia do portfolio](assets/hero.webp)
 
